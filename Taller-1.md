@@ -10,6 +10,15 @@ Una sencilla aplicación web hecha con Django que permite a los usuarios ver pel
 
 Esta página fue desarrollada como práctica de conceptos básicos de desarrollo web con **Django**, **HTML** y **Bootstrap**.
 
+**Story User**
+As a user browsing the movie platform, I want to view the movie’s title, description, rating, and access a link to watch it so that I can quickly decide which movie to watch based on key information and user feedback. 
+
+**Acceptance Criteria**
+
+- Users can give a rating from 1 to 5 stars.
+- Users can see the movie’s title and short description.
+- Each movie includes a working link that redirects to the full movie or trailer.
+
 ---
 
 ## ¿Cómo funciona?
