@@ -15,6 +15,8 @@
 
 <img width="1905" height="474" alt="image" src="https://github.com/user-attachments/assets/6751a0af-bf03-4781-a1d9-efb52cc9bac1" />
 
+## Estadísticas 
+
 <img width="1916" height="1092" alt="image" src="https://github.com/user-attachments/assets/5af24174-df4d-42e4-8d2f-f3b5736d83bd" />
 <img width="1892" height="1081" alt="image" src="https://github.com/user-attachments/assets/75f29c78-472b-4a7d-a5e1-b67eecdd127a" />
 
